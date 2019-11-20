@@ -1,1 +1,2 @@
+The schematic of the experiment shows a random-block design with fire and seeding treatments nested within precipitation treatments in 4 blocks, nested within two soil types. There are 3 plots per block and 3 subplots per plot. Precipitation treatments are severe (80 % cover), moderate (50 % cover), and ambient (no cover). Each plot has a control subplot of no seed and no burn. Two of the subplots receive the burning treatment, and of those one subplot receives the seeding treatment. 
 ![](https://i.imgur.com/yDRFf5V.png)
